@@ -51,7 +51,7 @@ The cleaning steps included:
 5. Replaced missing city and order status values with "Unknown".
 6. Calculated missing quantity and unit price values where sufficient information was available.
 7. Checked and corrected data types.
-
+8. Left one missing order date blank because it could not be reliably determined.
 The cleaned dataset was then used for further analysis in Excel.
 
 
@@ -74,4 +74,4 @@ The dashboard provides a visual summary of sales performance and key business fi
 
 ## Project File
 
-- `Retail_Sales_Analysis_Dashboard.xlsx` – The Excel workbook containing the retail sales analysis, PivotTables, charts and interactive dashboard.
+- [Retail_Sales_Analysis_Practice.xlsx](Retail_Sales_Analysis_Practice.xlsx)
