@@ -74,4 +74,4 @@ The dashboard provides a visual summary of sales performance and key business fi
 
 ## Project File
 
-- [Retail_Sales_Analysis_Practice.xlsx](Retail_Sales_Analysis_Practice.xlsx)
+- [Retail_Sales_AnalysisDashboard.xlsx](Retail_Sales_Analysis_Dashboard.xlsx)
